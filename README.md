@@ -327,3 +327,7 @@ agent_trust.py              the tool, one file
 tests/test_agent_trust.py   unittest suite
 tests/fixtures/             demo workspace: three incidents, one benign doc, one trusted file
 ```
+
+## Related
+
+- [truststale](https://github.com/trinathone/truststale): inventories workspace-trust stores and diffs executable config inside folders you already trusted, so config planted after you said yes shows up.
